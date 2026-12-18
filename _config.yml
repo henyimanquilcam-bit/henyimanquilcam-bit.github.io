@@ -1,0 +1,61 @@
+# ============================================
+# CONFIGURACIÓN GENERAL DEL SITIO
+# ============================================
+title: Mi Sitio Personal
+author: Henyi
+email: henyimanquilcam@gmail.com
+description: >-
+  Sitio web personal creado con Jekyll y alojado en GitHub Pages
+  como parte de la práctica del curso. Aquí publico mis proyectos,
+  notas y avances.
+
+# ============================================
+# URL DEL SITIO
+# ============================================
+baseurl: ""
+url: "https://henyimanquilcam-bit.github.io"
+
+# ============================================
+# REDES SOCIALES (aparecen en el pie de página)
+# ============================================
+github_username: henyimanquilcam-bit
+
+# ============================================
+# IDIOMA Y FECHAS
+# ============================================
+lang: es
+timezone: America/Lima
+date_format: "%d/%m/%Y"
+
+# ============================================
+# TEMA Y PLUGINS
+# ============================================
+theme: minima
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+# ============================================
+# NAVEGACIÓN SUPERIOR
+# ============================================
+header_pages:
+  - about.markdown
+
+# ============================================
+# PUBLICACIONES Y MARKDOWN
+# ============================================
+show_excerpts: true
+markdown: kramdown
+kramdown:
+  input: GFM
+highlighter: rouge
+
+# ============================================
+# ARCHIVOS QUE JEKYLL NO DEBE PROCESAR
+# ============================================
+exclude:
+  - .sass-cache/
+  - .jekyll-cache/
+  - node_modules/
+  - vendor/
+  - README.md
